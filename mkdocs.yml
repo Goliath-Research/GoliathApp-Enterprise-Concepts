@@ -1,0 +1,60 @@
+# MkDocs Material site for Course 1 (Goliath Research Academy).
+# Pushes to main publish https://goliath-research.github.io/GoliathApp-Enterprise-Concepts/
+site_name: "GoliathApp: Enterprise Application Concepts"
+site_description: "Enterprise Platforms with GoliathApp · Course 1 · Goliath Research Academy"
+site_url: https://goliath-research.github.io/GoliathApp-Enterprise-Concepts/
+repo_url: https://github.com/Goliath-Research/GoliathApp-Enterprise-Concepts
+repo_name: Goliath-Research/GoliathApp-Enterprise-Concepts
+docs_dir: _docs_build
+site_dir: site
+strict: true
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - "Stage A — Foundations":
+      - "1. Platform Thinking": "1 - Platform Thinking/01_content.md"
+      - "2. Reproducible Installation": "2 - Reproducible Installation/02_content.md"
+  - "Stage B — Modeling the Domain as Data":
+      - "3. Meta Object Model I": "3 - Meta Object Model I/03_content.md"
+      - "4. Meta Object Model II": "4 - Meta Object Model II/04_content.md"
+      - "5. Actions as Class Methods": "5 - Actions as Class Methods/05_content.md"
+      - "6. The Semantic Layer": "6 - The Semantic Layer/06_content.md"
+  - "Stage C — Identity, Access and Tenancy":
+      - "7. Authentication & Sessions": "7 - Authentication & Sessions/07_content.md"
+      - "8. Authorization, Tenancy & Navigation": "8 - Authorization, Tenancy & Navigation/08_content.md"
+  - "Stage D — Executing Work":
+      - "9. Workflows as Data": "9 - Workflows as Data/09_content.md"
+      - "10. Distributed Workers & Leases": "10 - Distributed Workers & Leases/10_content.md"
+      - "11. Events & Device Adapters": "11 - Events & Device Adapters/11_content.md"
+      - "12. Configuration & Entitlements": "12 - Configuration & Entitlements/12_content.md"
+  - "Stage E — Trust, Extension and Operations":
+      - "13. Traceability & Audit": "13 - Traceability & Audit/13_content.md"
+      - "14. Descendant Applications & Capstone": "14 - Descendant Applications & Capstone/14_content.md"
+
+plugins:
+  - search
+  - mermaid2:
+      version: 9.4.3
+      arguments:
+        theme: default
+        securityLevel: loose
+        startOnLoad: true
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid

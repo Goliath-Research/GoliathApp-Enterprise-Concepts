@@ -230,7 +230,7 @@ runs every module suite, builds and starts the portal against the lab, and runs 
 
 ## 6. Follow-On Course
 
-*Genomics with GoliathOmics* (in preparation) applies these platform concepts to a full descendant application.
+[Genomics with GoliathOmics](https://goliath-research.github.io/Genomics-with-GoliathOmics/) ([repository](https://github.com/Goliath-Research/Genomics-with-GoliathOmics)) applies these platform concepts to a full descendant application.
 
 ## 7. Institutional & Disclosure Notice
 * **Non-Credit / Portfolio Alignment:** Courses offered directly through **Goliath Research Academy** (`academy.goliathresearch.com`) are non-credit professional and technical training modules. While aligned with Florida Statewide Course Numbering System (SCNS) competencies for portfolio and prior-learning assessment (PLA) documentation, direct college credit is awarded solely at the discretion of accredited receiving institutions.

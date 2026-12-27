@@ -230,3 +230,7 @@ __marimo__/
 .env
 node_modules/
 __marimo__/
+
+# Staged MkDocs output (GitHub Pages)
+_docs_build/
+site/
