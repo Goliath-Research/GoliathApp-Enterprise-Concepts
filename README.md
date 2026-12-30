@@ -18,6 +18,16 @@
 > for avocational, non-credit self-study and personal enrichment. It does not grant academic
 > credit, degrees, diplomas, certificates of completion intended for vocational licensure, or
 > career-placement guarantees.
+>
+> **Platform security additions since the pinned lab (December 2026).** The lab remains pinned at
+> `b2a4f552` (PR `#109–#113`) for reproducible CI stability. GoliathApp `main` has since added
+> **OpenBao** (Transit KEKs, KV secrets, AppRole, and `openbao_issued` dynamic PostgreSQL logins),
+> **G1** field-level AES-256-GCM encryption, **Row-Level Security (RLS)**, inheritable NavTree RBAC,
+> Meta `DeletePolicy` locks, MFA step-up, and break-glass access. See the
+> [GoliathApp OpenBao runbook](https://goliath-research.github.io/GoliathApp/security/openbao-runbook/),
+> [Layered security model](https://goliath-research.github.io/GoliathApp/platform-layered-security/),
+> and [Course 2 (`Genomics with GoliathOmics`)](https://goliath-research.github.io/Genomics-with-GoliathOmics/)
+> for coverage of those additions; they are slated for the next Course 1 lab pin bump.
 
 ---
 

@@ -42,6 +42,17 @@ original, accurate; complete, consistent, enduring, available).
 `pytest "13 - Traceability & Audit"` output and a one-page ALCOA+ table: for each letter, the GoliathApp
 feature that provides it and anything still missing (for example the portal signing screen, a follow-up).
 
+## Beyond the pinned lab (December 2026 security stack)
+
+This course lab pins GoliathApp `b2a4f552` (`#109–#113`). On GoliathApp `main`, the security layer has
+expanded with **G1–G8**, including **OpenBao** (Transit KEKs, KV secrets, AppRole, and short-lived
+PostgreSQL logins), **G1** restricted-field AES-256-GCM encryption, **Row-Level Security (RLS)**,
+inheritable NavTree RBAC, Meta `DeletePolicy` locks, MFA step-up, and break-glass access. Consult:
+
+- [OpenBao runbook](https://goliath-research.github.io/GoliathApp/security/openbao-runbook/)
+- [Layered security model](https://goliath-research.github.io/GoliathApp/platform-layered-security/)
+- [Security groundwork plan (`G1–G8`)](https://goliath-research.github.io/GoliathApp/security/enterprise-security-groundwork-plan/)
+
 ## Handoff to Module 14
 
 Module 14 rebuilds everything on a fresh database and proves it end to end.
