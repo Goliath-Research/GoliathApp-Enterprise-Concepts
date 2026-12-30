@@ -64,6 +64,13 @@ def stage() -> None:
         content = md.read_text(encoding="utf-8")
         dest.write_text(_rewrite_links(content, rel.parent), encoding="utf-8")
 
+    # Copy shared Goliath stylesheet into staged docs
+    css_src = ROOT / "docs_assets" / "stylesheets" / "goliath.css"
+    if css_src.is_file():
+        css_dest = OUT / "stylesheets" / "goliath.css"
+        css_dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(css_src, css_dest)
+
     count = sum(1 for _ in OUT.rglob("*.md"))
     print(f"Staged {count} Markdown pages into {OUT}")
 
